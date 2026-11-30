@@ -7,7 +7,7 @@ export type Project = {
 };
 
 export const profile = {
-  name: "Anakha Sasidharan",
+  name: "Anakha_Sasidharan_ ",
   hello: "Hi, I'm Anakha Sasidharan",
   about:
     "A developer from Kerala who builds simple, fast websites with Next.js,Tailwind.",
