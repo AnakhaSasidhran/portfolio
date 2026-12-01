@@ -1,16 +1,28 @@
 import { profile } from "@/data/portfolio";
 
 export default function Contact() {
+  const items = [
+    { label: "Email", value: profile.email, href: `mailto:${profile.email}` },
+    // { label: "Phone", value: profile.phone, href: `tel:${profile.phone}` },
+    { label: "Location", value: profile.location, href: undefined },
+  ];
   return (
     <section id="contact" className="scroll-mt-20 py-16">
-      <div className="rounded-3xl bg-slate-900 p-10 text-white sm:p-14">
-        <h2 className="text-3xl font-bold sm:text-4xl">Let's work together</h2>
-        <a href={`mailto:${profile.email}`} className="mt-4 inline-block text-xl text-indigo-300 hover:underline">
-          {profile.email}
-        </a>
-        <div className="mt-6 flex gap-6">
-          <a href={profile.github} target="_blank" rel="noreferrer" className="hover:text-indigo-300">GitHub</a>
-          <a href={profile.linkedin} target="_blank" rel="noreferrer" className="hover:text-indigo-300">LinkedIn</a>
+      <div className="rounded-2xl border border-[#ff9a1f]/30 bg-[#ff9a1f]/10 p-8 sm:p-12">
+        <h2 className="text-3xl font-bold">
+          Get In <span className="text-[#ff9a1f]">Touch</span>
+        </h2>
+        <div className="mt-8 grid gap-6 sm:grid-cols-3">
+          {items.map((i) => (
+            <div key={i.label}>
+              <p className="text-sm text-white/60">{i.label}</p>
+              {i.href ? (
+                <a href={i.href} className="font-medium hover:text-[#ff9a1f]">{i.value}</a>
+              ) : (
+                <p className="font-medium">{i.value}</p>
+              )}
+            </div>
+          ))}
         </div>
       </div>
     </section>

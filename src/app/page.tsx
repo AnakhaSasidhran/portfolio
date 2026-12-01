@@ -1,7 +1,6 @@
-// import Image from "next/image";
-
 import Navbar from "@/components/Navbar";
-// import Hero from "@/components/Hero";
+import Hero from "@/components/Hero";
+import Services from "@/components/Services";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
@@ -10,10 +9,11 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white text-slate-900">
+    <div className="min-h-screen bg-gradient-to-b from-[#1a0d08] via-[#2a1208] to-[#1a0d08] text-white">
       <Navbar />
-      <main className="mx-auto max-w-5xl px-6">
-        {/* <Hero /> */}
+      <main className="mx-auto max-w-6xl px-6">
+        <Hero />
+        <Services />
         <About />
         <Skills />
         <Projects />
