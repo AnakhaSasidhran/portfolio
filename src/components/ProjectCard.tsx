@@ -1,11 +1,15 @@
 import type { Project } from "@/data/portfolio";
 
-export default function ProjectCard({ title, desc, stack, color, link }: Project) {
+export default function ProjectCard({ title, tech, points }: Project) {
   return (
-    <a href={link} className={`${color} rounded-3xl p-8 transition hover:-translate-y-1`}>
-      <h3 className="text-2xl font-bold">{title}</h3>
-      <p className="mt-3 text-slate-700">{desc}</p>
-      <p className="mt-6 text-sm font-semibold">{stack}</p>
-    </a>
+    <div className="rounded-xl border border-white/10 bg-white/5 p-6 transition hover:border-[#ff9a1f]/60">
+      <h3 className="text-xl font-bold">{title}</h3>
+      <p className="mt-1 text-sm text-[#ff9a1f]">{tech}</p>
+      <ul className="mt-4 list-disc space-y-1 pl-5 text-sm text-white/65">
+        {points.map((p) => (
+          <li key={p}>{p}</li>
+        ))}
+      </ul>
+    </div>
   );
 }
