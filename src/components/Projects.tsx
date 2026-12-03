@@ -7,7 +7,7 @@ export default function Projects() {
       <h2 className="text-3xl font-bold">
         My <span className="text-[#ff9a1f]">Projects</span>
       </h2>
-      projects ddd
+      projects 
       <div className="mt-8 grid gap-5 md:grid-cols-2">
         {projects.map((p) => (
           <ProjectCard key={p.title} {...p} />
